@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>MQTT Buttons</title>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/paho-mqtt/1.0.1/mqttws31.min.js"></script>
+</head>
+<body>
+	<h1>MQTT Buttons</h1>
+	<button onclick="sendMessage('o')">Off</button>
+	<button onclick="sendMessage('e')">Entry</button>
+	<button onclick="sendMessage('s')">Satellite</button>
+
+	<script>
+		// Set up MQTT client
+		var client = new Paho.MQTT.Client("driver.cloudmqtt.com", 38641, "website");
+
+		// Set up connection options
+		var options = {
+			useSSL: false,
+			userName: "elsozzst",
+			password: "2-xzYh9-Rn6P",
+            //port: 18641,
+			timeout: 3,
+			keepAliveInterval: 60,
+			onSuccess: onConnect,
+			onFailure: onFailure
+		};
+
+		// Set up callback functions
+		client.onConnectionLost = onConnectionLost;
+		client.onMessageArrived = onMessageArrived;
+
+		// Connect to MQTT server
+		client.connect(options);
+
+		// Called when the connection is successful
+		function onConnect() {
+			console.log("Connected to MQTT server.");
+		}
+
+		// Called when the connection fails
+		function onFailure(message) {
+			console.log("Connection failed: " + message.errorMessage);
+		}
+
+		// Called when the connection is lost
+		function onConnectionLost(responseObject) {
+			if (responseObject.errorCode !== 0) {
+				console.log("Connection lost: " + responseObject.errorMessage);
+			}
+		}
+
+		// Called when a message arrives
+		function onMessageArrived(message) {
+			console.log("Message received: " + message.payloadString);
+		}
+
+		// Send a message to the MQTT server
+		function sendMessage(message) {
+			var topic = "topic-name";
+			var payload = message;
+			var qos = 0;
+			var retained = false;
+
+			var message = new Paho.MQTT.Message(payload);
+			message.destinationName = topic;
+			message.qos = qos;
+			message.retained = retained;
+
+			client.send(message);
+			console.log("Message sent: " + payload);
+		}
+	</script>
+</body>
+</html>

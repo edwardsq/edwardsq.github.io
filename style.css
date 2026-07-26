@@ -450,6 +450,19 @@ a:visited
     transition: color 700ms linear;
 }
 
+.raptor
+{
+    background-color:black;
+    padding-left:50px;
+    padding-right:50px;
+    z-index: 1;
+    padding-top:50px;
+    padding-bottom: 50px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
 .portfolio
 {
     background-color:white;

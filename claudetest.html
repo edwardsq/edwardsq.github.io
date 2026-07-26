@@ -1,0 +1,254 @@
+<!DOCTYPE HTML>
+<html lang="en-US">
+    <head>
+        <title>Quinn Edwards</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="description" content="Quinn Edwards: Design Portfolio"/>
+        <meta property="og:image" content="https://edwardsq.github.io/images/homepage-img.PNG">
+        <meta name="keywords" content="HTML, CSS, JavaScript, PHP" />
+        <meta name="author" content="QuinnEdwards" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=.25">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+        <script>
+            $(document).ready(function(){
+                $(".doc-loader").fadeOut("fast");
+                $(".portfolio-entry").hover(function() {
+             $("img",this).stop(true).fadeTo("fast", 0);
+            }, function() {
+             $("img",this).stop(true).fadeTo("fast", 1);
+            });
+            });
+        </script>
+        <script>
+            $(document).ready(function(){
+            var $hamburger = $(".hamburger");
+            var $menu = $(".menu");
+            var $alreadyhere = $(".already-here");
+            $hamburger.on("click", function(e) {
+            $hamburger.toggleClass("is-active");
+            $menu.fadeToggle().css("display","flex");
+            // Do something else, like open/close menu
+            });
+            $alreadyhere.on("click", function(e) {
+            $hamburger.toggleClass("is-active");
+            $menu.fadeToggle().css("display","flex");
+            // Do something else, like open/close menu
+            });
+            });
+          </script>
+        <script src="/js/fadeandtypingscript.js"></script>
+        <link href="https://fonts.googleapis.com/css?family=Cabin&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="images/QE Logo Circle.png" />
+        <link href="dist/hamburgers.css" rel="stylesheet"> 
+        <link href='http://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville&family=Lora&family=PT+Serif:ital@1&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css"  href='claudestyle.css' />
+
+    </head>
+    <body>
+        <table class="doc-loader">
+            <tbody>
+                <tr>
+                    <td>
+                        <img src="images/loader.gif" alt="Loading...">                    
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <div class="header-universal">
+            <div class="header-background"></div>
+            <a href="#home"><img src="images/QE Logo Trans.png" class="logo-image"></a>
+            <button class="hamburger hamburger--squeeze" type="button">
+                <span class="hamburger-box">
+                  <span class="hamburger-inner"></span>
+                </span>
+              </button>
+        </div>
+        <div class="menu">
+            <p><a href="#portfolio"><span class="already-here">PORTFOLIO</span></a><br>
+            <a href="aboutme.html">ABOUT ME</a><br>
+            <a href="contactme.html">CONTACT</a></p>
+        </div>
+        <a name="home"><section class="splash">
+            <div class="intro-wrapper">
+                <div class="intro-main">
+                   <p id="intro">
+                        <span id="first-line">quinn edwards<br></span>
+                        <span id="pronun">[/kwin/ /edwards/]</span> &nbsp;<span id="noun">noun</span><br> <div id="hline"></div></p>
+                    <p id="defs">
+                        engineer, designer, <span
+                        class="txt-rotate"
+                        data-period="2200"
+                        data-rotate='[ "maker.", "pilot.", "creator.", "nerd.", "printer.", "artist." ]'></span>
+                   </p>
+                </div>
+            <!-- <div class="intro-shader"></div> -->
+            </div>
+            <img src="images/bandwdownscaled33_compressed_lossy.jpg" id="intro-pic">
+            <a href="#portfolio"><div id="pointer-portfolio-main">Portfolio<br>&#9660</div></a>
+            <a href="aboutme.html"><div class = "rotate-left scrolled-p" id="pointer-about">About Me<br>&#9660</div></a>
+            <a href="contactme.html"><div class = "rotate-right" id="pointer-contact">Contact<br>&#9660</div></a>
+        </section></a>
+        <div class="raptor">
+            <div class="raptor-background"></div>
+            <div class="raptor-content">
+                <img src="images/sx_logo.webp" alt="Left Logo" class="raptor-left-logo">
+                <img src="images/thin_right.png" alt="Right Logo" class="raptor-right-logo">
+            </div>
+        </div>
+        <a name="portfolio"><section class="portfolio">
+            <a href="whoosh.html"><div class="portfolio-entry" id="whoosh">
+                <img src="images/whoosh_square_bw.png">
+            <div class="overlay">
+                <div class="text"><span>Whoosh</span><br><em>The world's first retractable Heelys.</em></div>
+            </div>
+            </div></a>
+            <a href="airbrakes.html"><div class="portfolio-entry" id="airbrakes">
+                <img src="images/rocket_bw.png">
+                <div class="overlay">
+                    <div class="text"><span>High Power Rocket Airbrakes</span><br><em>Advanced mechanical, electrical, and control systems engineering to guide a rocket to a precise height.</em></div>
+                </div>
+            </div></a>
+            <a href="pcbs.html"><div class="portfolio-entry" id="pcbs">
+                <img src="images/pcbs_square_bw.png">
+            <div class="overlay">
+                <div class="text"><span>Printed Circuit Boards</span><br><em>Elevating my projects' electronics to a professional level.</em></div>
+            </div>
+            </div></a>
+            <a href="dev_showcase.html"><div class="portfolio-entry" id="dev">
+                <img src="images/dev_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Duke Electric Vehicles</span><br><em>World Record Most Efficient Vehicle, set in 2019.</em></div>
+                </div>
+            </div></a>
+            <a href="cubesats.html"><div class="portfolio-entry" id="cubesat">
+                <img src="images/cubesat_bw.png">
+                <div class="overlay">
+                    <div class="text"><span>Electric Cubesat Deployer</span><br><em>Able to deploy multiple payloads under tight space constraints.</em></div>
+                </div>
+            </div></a>
+            <a href="smartdorm.html"><div class="portfolio-entry" id="smartdorm">
+                <img src="images/sd_square_2.png">
+            <div class="overlay">
+                <div class="text"><span>The SmartDorm Project</span><br><em>Integrating microcontrollers and scheduling into a fully connected IOT college dorm room.</em></div>
+            </div>
+            </div></a>
+            
+            <a href="oven.html"><div class="portfolio-entry" id="oven">
+                <img src="images/oven bw.png">
+            <div class="overlay">
+                <div class="text"><span>DoughLove Smart Oven</span><br><em>"The keurig for baked goods."</em></div>
+            </div>
+            </div></a>
+
+            <a href="art.html"><div class="portfolio-entry" id="art">
+                    <img src="images/clocks_square-2.png">
+                    <div class="overlay">
+                            <div class="text"><span>Hacks & Art</span><br><em>Things from my free time in a makerspace</em></div>
+                    </div>
+            </div></a>
+            <a href="enable.html"><div class="portfolio-entry" id="enable">
+                    <img src="images/enable_square_2.png">
+                    <div class="overlay">
+                        <div class="text"><span>Duke Enable</span><br><em>Designing custom 3D printed prosthetics for members of the Durham community like Logan, 6, pictured here.</em></div>
+                    </div>
+            </div></a>
+            <a href="fpv.html"><div class="portfolio-entry" id="fpv">
+                    <img src="images/fpv_square_2.png">
+                    <div class="overlay">
+                        <div class="text"><span>FPV Racing Drones</span><br><em>Avid quadcopter pilot with experience in drone photography and the building and flying of racing drones.</em></div>
+                    </div>
+            </div></a>
+            <a href="test-stand.html"><div class="portfolio-entry" id="test-stand">
+                <img src="images/thrust_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Thrust Test Stand</span><br><em>DIY solution for EDF, rocket, and motor thrust characterization.</em></div>
+                </div>
+            </div></a>
+            <a href="website.html"><div class="portfolio-entry" id="website">
+                <img src="images/website_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>This Website</span><br><em>Coded by me from the ground up using HTML, CSS, JS, and Bootstrap.</em></div>
+                </div>
+            </div></a>
+            <a href="bayes.html"><div class="portfolio-entry" id="bayes">
+                <img src="images/bayes_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Bayesian March Madness</span><br><em>Creating a simple algorithm which correctly predicted the winner of the 2019 NCAA Men's Basketball Tournament.</em></div>
+                </div>
+            </div></a>
+            <a href="3dprinting.html"><div class="portfolio-entry" id="prints">
+                <img src="images/3dprinting_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>3D Printing</span><br><em>I have print jobs running more or less nonstop on the two 3D printers I keep in my closet.</em></div>
+                </div>
+            </div></a>
+            
+            <a href="leds.html"><div class="portfolio-entry" id="hexlights">
+                <img src="images/hexlights_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>LED Light Displays</span><br><em>Large scale blend of fabrication, electronics, coding, and art.</em></div>
+                </div>
+            </div></a>
+            
+            <a href="part107.html"><div class="portfolio-entry" id="part107">
+                <img src="images/dronephoto_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Drone Photography</span><br><em>FAA Part 107 Licenced Commercial Drone Pilot with experience in real estate and cinematic videography.</em></div>
+                </div>
+            </div></a>
+            <div class="portfolio-entry" id="tank">
+                <img src="images/tank_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Tank?</span><br><em>It's what it looks like...</em></div>
+                </div>
+            </div>
+            <!-- <a href="rocketcar.html"> --><div class="portfolio-entry" id="rocket-car">
+                <img src="images/new_rc_bw.png">
+                <div class="overlay">
+                    <div class="text"><span>Rocket Car</span><br><em>The brushless motor makes it fast enough already, but the up to E class rocket takes it one step further.</em></div>
+                </div>
+            </div><!-- </a> -->
+            <div class="portfolio-entry" id="flyak">
+                <img src="images/flyak_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>The Flyak</span><br><em>A hydrofoil kayak for class.</em></div>
+                </div>
+            </div>
+            <div class="portfolio-entry" id="battlebot">
+                <img src="images/battlebot_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>BattleBot Make-athon 2020</span><br><em>Combat robot created from scratch in 36 hours.</em></div>
+                </div>
+            </div>
+            <div class="portfolio-entry" id="tube">
+                <img src="images/tube_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Pneumatic Tube Opener</span><br><em>A purpose built device for the Duke University Hospital Central Lab aiding in processing samples.</em></div>
+                </div>
+            </div>
+            <div class="portfolio-entry" id="frc">
+                <img src="images/sciborgs_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>FIRST Robotics</span><br><em>Head of Construction for FRC Team 1155, lead designer of 2017 and 2018 robots.</em></div>
+                </div>
+            </div>
+            <!-- <div class="portfolio-entry" id="ama">
+                <img src="images/fpv_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Academy of Model Aeronautics</span><br><em>Recent member of Duke's club focusing on autonomous drone operation.</em></div>
+                </div>
+            </div>
+            <div class="portfolio-entry" id="rube">
+                <img src="images/fpv_square_2.png">
+                <div class="overlay">
+                    <div class="text"><span>Rube Goldberg Machine</span><br><em>Team leader on class final project testing design, construction, and circuitry skills.</em></div>
+                </div>
+            </div> -->
+        </section></a>
+        <section class="footer">
+            <div id="copyright">Copyright 2023 Quinn Edwards.</div>
+        </section>
+    </body>
+</html>
