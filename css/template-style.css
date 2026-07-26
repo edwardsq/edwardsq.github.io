@@ -1,7 +1,0 @@
-.testfun{
-    color: red
-}
-
-[data-bs-theme=dark] .testfun {
-    color: green;
-  }
