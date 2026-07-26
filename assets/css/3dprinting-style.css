@@ -1,40 +1,3 @@
-html{
-    overflow-x: hidden;
-}
-body{
-    /* !important needed: the shared style.css sets body { overflow-x: auto }
-       and loads after this file, which would otherwise win the cascade tie
-       and silently re-enable the horizontal scrollbar this page doesn't want. */
-    overflow-x: hidden !important;
-    overflow-y: clip;
-}
-
-table {
-    border-collapse: collapse;
-  }
-  table td {
-    border: 3px solid white; 
-  }
-  table tr:first-child td {
-    border-top: 0;
-  }
-  table tr td:first-child {
-    border-left: 0;
-  }
-  table tr:last-child td {
-    border-bottom: 0;
-  }
-  table tr td:last-child {
-    border-right: 0;
-  }
-
-.back-button{
-    font-size: 40px;
-    z-index: 10;
-    position: absolute;
-    left: 30px;
-    top: 20px;
-}
 .proj-splash{
     width: 100%;
     height: 100vh;
@@ -63,48 +26,6 @@ table {
     background-color: white;
     padding:20px;
 }
-.features-wrapper{
-    width: 100%;
-    text-align: center;
-}
-.features-wrapper > h4{
-    font-family: 'Oswald', sans-serif;
-    color: gray;
-}
-.feature{
-    display: block;
-    padding-top: 15px;
-}
-.feature-icon{
-    width:50px;
-    height: 50px;
-    display: inline-block;
-}
-.feature-name{
-    display: inline-block;
-    padding-left: 15px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 400px;
-    color: gray;
-}
-.abstract{
-    font-family: 'Open Sans', sans-serif;
-    padding-top: 10px;
-}
-
-.mobile-splash-desc{
-    display: none;
-    padding:15px;
-    font-family: 'Oswald', sans-serif;
-    text-align: center;
-    background-color: white;
-}
-.mobile-splash-features{
-    display: none;
-    background-color: white;
-    padding:20px;
-}
-
 .main-img{
     padding:0 !important;
     overflow: hidden;
@@ -253,35 +174,8 @@ table {
     text-align: center;
 }
 
-.halves-desc{
-    padding: 20px;
-}
-.halves-desc > div{
-    text-align: center;
-}
-.right-img{
-    background-color: lightgray;
-}
-.left-img{
-    background-color: white;
-}
 .halves-desc > div > div > div > h1{
     font-family: 'Oswald', sans-serif;
-}
-.gallery{
-    overflow-x: hidden;
-    overflow-y: clip;
-}
-.gallery > div > div > .col-md{
-    padding:0px !important;
-}
-
-.gallery-img{
-    height: 400px;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    transition:0.3s;
 }
 .gallery-img:hover{
     transform: scale(1.05);
@@ -297,9 +191,6 @@ table {
 }
 #img-3{
     background-image: url("../images/bandwdownscaled33.jpg");
-}
-.no-pad{
-    padding: none;
 }
 .gallery-num{
     color: lightgray;
@@ -346,26 +237,6 @@ table {
     font-size: 30px;
     font-family: 'Oswald', sans-serif;
 }
-.learn-more > h2{
-    font-family: 'Oswald', sans-serif;
-}
-.learn-more > a{
-    color: white !important;
-}
-.contact-button{
-    margin-left: 20px;
-    font-size: 30px;
-    font-family: 'Oswald', sans-serif;
-    border: 2px solid white;
-    border-radius: 8px;
-    padding-left: 10px;
-    padding-right: 10px;
-}
-.contact-button:hover{
-    background-color: white;
-    color: #030040;
-    transition: 0.3s;
-}
 #blue-link{
     color:blue;
 }
@@ -393,7 +264,4 @@ table {
 }
 #img-7{
     background-image: url("../images/rcar_square_1.png");
-}
-.doc-loader {
-    transition: opacity 0.3s ease;
 }

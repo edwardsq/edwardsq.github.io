@@ -1,22 +1,3 @@
-html{
-    overflow-x: hidden;
-}
-body{
-    /* !important needed: the shared style.css sets body { overflow-x: auto }
-       and loads after this file, which would otherwise win the cascade tie
-       and silently re-enable the horizontal scrollbar this page doesn't want. */
-    overflow-x: hidden !important;
-    overflow-y: clip;
-}
-
-.back-button{
-    font-size: 40px;
-    z-index: 10;
-    position: absolute;
-    left: 30px;
-    top: 20px;
-}
-
 .proj-splash{
     width: 100%;
     height: 100vh;
@@ -45,48 +26,6 @@ body{
     background-color: white;
     padding:20px;
 }
-.features-wrapper{
-    width: 100%;
-    text-align: center;
-}
-.features-wrapper > h4{
-    font-family: 'Oswald', sans-serif;
-    color: gray;
-}
-.feature{
-    display: block;
-    padding-top: 15px;
-}
-.feature-icon{
-    width:50px;
-    height: 50px;
-    display: inline-block;
-}
-.feature-name{
-    display: inline-block;
-    padding-left: 15px;
-    font-family: 'Oswald', sans-serif;
-    font-weight: 400px;
-    color: gray;
-}
-.abstract{
-    font-family: 'Open Sans', sans-serif;
-    padding-top: 10px;
-}
-
-.mobile-splash-desc{
-    display: none;
-    padding:15px;
-    font-family: 'Oswald', sans-serif;
-    text-align: center;
-    background-color: white;
-}
-.mobile-splash-features{
-    display: none;
-    background-color: white;
-    padding:20px;
-}
-
 .main-img{
     padding:0 !important;
     overflow: hidden;
@@ -197,34 +136,8 @@ body{
 #wr-left{
     background-image: url("../images/dev_plaque.JPG");
 }
-.halves-desc{
-    padding: 20px;
-}
-.halves-desc > div{
-    text-align: center;
-}
-.right-img{
-    background-color: lightgray;
-}
-.left-img{
-    background-color: white;
-}
 .halves-desc > div > div > div > h1{
     font-family: 'Oswald', sans-serif;
-}
-.gallery{
-    overflow-x: hidden;
-    overflow-y: clip;
-}
-.gallery > div > div > .col-md{
-    padding:0px !important;
-}
-.gallery-img{
-    height: 400px;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    transition:0.3s;
 }
 .gallery-img:hover{
     transform: scale(1.05);
@@ -259,9 +172,6 @@ body{
     text-decoration: underline;
 }
 
-.no-pad{
-    padding: none;
-}
 .gallery-num{
     color: lightgray;
     font-family: 'Oswald', sans-serif;
@@ -291,6 +201,3 @@ body{
       text-align: center;
       color:white
   }
-.doc-loader {
-    transition: opacity 0.3s ease;
-}
