@@ -53,10 +53,6 @@ html{
     height:inherit;
     position: absolute;
     z-index: 3;
-    -webkit-transition: background-color 700ms linear;
-    -moz-transition: background-color 700ms linear;
-    -o-transition: background-color 700ms linear;
-    -ms-transition: background-color 700ms linear;
     transition: background-color 700ms linear;
 }
 
@@ -82,10 +78,6 @@ html{
 .hamburger.scrolled-m .hamburger-inner,
   .hamburger.scrolled-m .hamburger-inner::before,
   .hamburger.scrolled-m .hamburger-inner::after {
-    -webkit-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
-    -moz-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
-    -o-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
-    -ms-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
     transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
     background-color: black; }
 
@@ -433,10 +425,6 @@ a:visited
     z-index: 10;
     color: white;
     transition:opacity 0.7s;
-    -webkit-transition: color 700ms linear;
-    -moz-transition: color 700ms linear;
-    -o-transition: color 700ms linear;
-    -ms-transition: color 700ms linear;
     transition: color 700ms linear;
 }
 
@@ -454,10 +442,6 @@ a:visited
     z-index: 10;
     color: white;
     transition:opacity 0.7s;
-    -webkit-transition: color 700ms linear;
-    -moz-transition: color 700ms linear;
-    -o-transition: color 700ms linear;
-    -ms-transition: color 700ms linear;
     transition: color 700ms linear;
 }
 
