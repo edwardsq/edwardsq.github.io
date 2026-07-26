@@ -72,11 +72,11 @@ html{
 .hamburger.scrolled-m .hamburger-inner,
   .hamburger.scrolled-m .hamburger-inner::before,
   .hamburger.scrolled-m .hamburger-inner::after {
-    -webkit-transition: background-color 700ms linear;
-    -moz-transition: background-color 700ms linear;
-    -o-transition: background-color 700ms linear;
-    -ms-transition: background-color 700ms linear;
-    transition: background-color 700ms linear;
+    -webkit-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
+    -moz-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
+    -o-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
+    -ms-transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
+    transition: background-color 700ms linear, transform 0.15s ease, top 0.15s ease, opacity 0.15s ease, bottom 0.15s ease;
     background-color: black; }
 
 .logo-image
