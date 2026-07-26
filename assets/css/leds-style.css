@@ -688,3 +688,6 @@ td{
     min-height: 300px;
     padding: 20px;
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

@@ -451,3 +451,6 @@ td{
     color: #030040;
     transition: 0.3s;
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

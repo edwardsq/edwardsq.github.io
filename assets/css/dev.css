@@ -281,3 +281,6 @@ body{
       text-align: center;
       color:white
   }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

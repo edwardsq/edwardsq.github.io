@@ -482,3 +482,6 @@ td{
 #img-7{
     background-image: url("../images/rcar_square_1.png");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

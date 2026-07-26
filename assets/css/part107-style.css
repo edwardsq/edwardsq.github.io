@@ -467,3 +467,6 @@ td{
 #brooklyn-img{
     background-image: url("../images/brooklyn_gif.gif");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

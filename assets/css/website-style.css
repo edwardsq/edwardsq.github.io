@@ -469,3 +469,6 @@ td{
 #product-img{
     background-image: url("../images/project_pages_img.PNG");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

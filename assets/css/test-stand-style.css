@@ -471,3 +471,6 @@ td{
 #data-img{
     background-image: url("../images/arduino-serial-plotter.gif");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

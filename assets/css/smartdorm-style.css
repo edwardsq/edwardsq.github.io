@@ -495,3 +495,6 @@ td{
 #ifttt-img{
     background-image: url("../images/sd_ifttt.PNG");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}

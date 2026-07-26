@@ -464,3 +464,6 @@ td{
 #matchup-img{
     background-image: url("../images/bayes_matchup.jpg");
 }
+.doc-loader {
+    transition: opacity 0.3s ease;
+}
