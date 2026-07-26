@@ -12,6 +12,21 @@ $(document).ready(function () {
             $(".rotate-right").removeClass("scrolled-p");
         }
     });
+
+    // Mobile hamburger menu toggle. Uses toggleClass (a core jQuery method
+    // available on both the full and slim builds) instead of fadeToggle,
+    // which the slim build doesn't support and throws on.
+    var $hamburger = $(".hamburger");
+    var $menu = $(".menu");
+    var $alreadyhere = $(".already-here");
+
+    function toggleMenu() {
+        $hamburger.toggleClass("is-active");
+        $menu.toggleClass("menu-vis");
+    }
+
+    $hamburger.on("click", toggleMenu);
+    $alreadyhere.on("click", toggleMenu);
 });
 
 var TxtRotate = function(el, toRotate, period) {

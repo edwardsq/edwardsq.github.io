@@ -46,23 +46,6 @@
     <script src="../assets/js/fadeandtypingscript.js"></script>
     <title>Duke Electric Vehicles</title>
     <link rel="shortcut icon" href="../assets/images/QE Logo Circle.png" />
-    <script>
-      $(document).ready(function(){
-      var $hamburger = $(".hamburger");
-      var $menu = $(".menu");
-      var $alreadyhere = $(".already-here");
-      $hamburger.on("click", function(e) {
-      $hamburger.toggleClass("is-active");
-      $menu.fadeToggle().css("display","flex");
-      // Do something else, like open/close menu
-      });
-      $alreadyhere.on("click", function(e) {
-      $hamburger.toggleClass("is-active");
-      $menu.fadeToggle().css("display","flex");
-      // Do something else, like open/close menu
-      });
-      });
-    </script>
   </head>
   <body>
     <table class="doc-loader">
@@ -85,6 +68,11 @@
           </span>
         </button>
   </div>
+        <div class="menu">
+            <p><a href="../index.html#portfolio">PORTFOLIO</a><br>
+            <a href="aboutme.html">ABOUT ME</a><br>
+            <a href="contactme.html">CONTACT</a></p>
+        </div>
 
     <div class="proj-splash">
       <div class="proj-splash-desc">
