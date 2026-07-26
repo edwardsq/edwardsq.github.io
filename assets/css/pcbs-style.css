@@ -99,9 +99,11 @@
     -webkit-animation-name: fade;
     -webkit-animation-iteration-count: infinite;
     -webkit-animation-duration: 6s;
+    -webkit-animation-fill-mode: backwards;
     animation-name: fade;
     animation-iteration-count: infinite;
     animation-duration: 6s;
+    animation-fill-mode: backwards;
     position: absolute;
     top: 0;
     display: block;
