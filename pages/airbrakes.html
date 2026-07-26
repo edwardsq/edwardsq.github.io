@@ -109,7 +109,7 @@
         </div>
         <div class="col-md text-md-center, p-4">
           <h2>A Need for (Less) Speed</h2>
-          At the Spaceport America Cup, the world's largest collegiate rocketry competition, competitors are awarded points based on how close their rocket comes to its altitude target. Most teams attempt this challenge by balancing their thrust and mass until one the available rocket flight simulators predicts they'll wind up close to their target. However, real world variability in launch conditions and rocket characteristics put a ceiling on the accuracy of that approach.
+          At the Spaceport America Cup, the world's largest collegiate rocketry competition, competitors are awarded points based on how close their rocket comes to its altitude target. Most teams attempt this challenge by balancing their thrust and mass until one of the available rocket flight simulators predicts they'll wind up close to their target. However, real world variability in launch conditions and rocket characteristics put a ceiling on the accuracy of that approach.
         </div>
       </div>
       <div class="row my-5 align-items-center">
@@ -117,7 +117,7 @@
           <div class="phold2"></div>
         </div>
         <div class="col-md text-md-center">
-          A growing cohort of teams are implementing active drag control, intentionally overshooting their alitude target in simulations so they can deploy airbrakes during flight that bleed off speed until the rocket is on course to hit its mark. One of my tasks this year for Duke Aero, Duke University's High Power Rocketry team, was to develop such a system, one that would take our rocket, on course for 11,000 feet in simulation, and deliver it precisely to its 10,000ft target.
+          A growing cohort of teams are implementing active drag control, intentionally overshooting their altitude target in simulations so they can deploy airbrakes during flight that bleed off speed until the rocket is on course to hit its mark. One of my tasks this year for Duke Aero, Duke University's High Power Rocketry team, was to develop such a system, one that would take our rocket, on course for 11,000 feet in simulation, and deliver it precisely to its 10,000ft target.
         </div>
       </div>
       <!-- <div class="row my-5 align-items-center">
@@ -129,7 +129,7 @@
       <h1>DESIGN GOALS</h1>
       <div class="container"><div class="row">
         <div class="col-md"><div class="gnd"><div class="goal-num">01&nbsp;</div><div class="goal-name">RELIABLE</div></div>
-        Flight critical system, so simplicity and reproducability is key.
+        Flight critical system, so simplicity and reproducibility is key.
         </div>
         <div class="col-md"><div class="gnd"><div class="goal-num">02&nbsp;</div><div class="goal-name">ROBUST</div></div>
         In the load path for launch and recovery, needs to withstand the force of the N600 motor and the shock of parachute deployment.
@@ -172,7 +172,7 @@
                   Optimized for Performance
               </h1>
               <p>
-                Linear action means boundary layer effects are constant across states and makes for simpler modeling. Final design optimized for exposed area and acheives 96.19% of theoretical maximum for this style of airbrake. High performance servo allows for 100 millisecond full actuation time.
+                Linear action means boundary layer effects are constant across states and makes for simpler modeling. Final design optimized for exposed area and achieves 96.19% of theoretical maximum for this style of airbrake. High performance servo allows for 100 millisecond full actuation time.
               </p>
           </div>
           
@@ -209,7 +209,7 @@
         <h2>20 Seconds to Apogee</h2>
         <p>The mechanical system, no matter how bulletproof, is only as good as the control system that runs it. This is bad news. Put mildly, this is a difficult control systems problem. <br><br> The airbrakes can only provide so much braking force, and that amount decreases throughout flight with the dynamic pressure, so it's pretty easy to wind up in a situation where even with the brakes fully extended you can't make your target. Additionally, the airbrakes can only remove energy from the system, they can't ever speed the rocket back up if it has slowed too much. So it's equally easy to put the rocket in a state where even with the airbrakes fully retracted there isn't enough energy left to make 10k ft.
         <br><br>
-        The situation only gets worse when you consider processing power. Using commercial ARM based microcontrollers means that onboard compute is limited, and with only 20 seconds between burnout and apogee every moment is precious. Asking the flight computer to do complex math or even trigenometry is a trade off with the number of updates you can make per second in flight. Anything beyond that (Model Predictive Control, Markov Chain Monte Carlo, etc.) is out of the question.
+        The situation only gets worse when you consider processing power. Using commercial ARM based microcontrollers means that onboard compute is limited, and with only 20 seconds between burnout and apogee every moment is precious. Asking the flight computer to do complex math or even trigonometry is a trade off with the number of updates you can make per second in flight. Anything beyond that (Model Predictive Control, Markov Chain Monte Carlo, etc.) is out of the question.
         </p></div>
       <div class="col-lg-6" id="envelope"></div>
     </div>
@@ -282,7 +282,7 @@
                 A Need for (less) Speed
             </div>
             <div class="col-md fit-text">
-              Competitors at the Spaceport America Cup are awarded points based on how close their rocket comes to its altitude target. While many teams accomplish this through rigorous simulation and carefully balancing the weight and thrust of the rocket, real world variability in weather and motor performance put a ceiling on the performance of such an approach. A growing cohort of teams are implementing active drag control, intentionally overshooting their alitude target in simulations just to deploy airbrakes during flight that bleed off speed until the rocket is on course to hit its mark. This system is designed to do just that: take a rocket which would otherwise be on course to fly to 11,000 ft and incrementally deploy airbrakes enough to lower the apogee to 10,000ft.
+              Competitors at the Spaceport America Cup are awarded points based on how close their rocket comes to its altitude target. While many teams accomplish this through rigorous simulation and carefully balancing the weight and thrust of the rocket, real world variability in weather and motor performance put a ceiling on the performance of such an approach. A growing cohort of teams are implementing active drag control, intentionally overshooting their altitude target in simulations just to deploy airbrakes during flight that bleed off speed until the rocket is on course to hit its mark. This system is designed to do just that: take a rocket which would otherwise be on course to fly to 11,000 ft and incrementally deploy airbrakes enough to lower the apogee to 10,000ft.
             </div>
           </div>
         </div>
