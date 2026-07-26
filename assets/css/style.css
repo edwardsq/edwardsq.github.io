@@ -14,33 +14,6 @@ html{
     overflow-x: hidden;
 }
 
-/* Bootstrap 4's grid columns shipped with position:relative built in;
-   Bootstrap 5 dropped it. A lot of this site's absolutely-positioned
-   overlays (gallery numbers, cycling images, etc.) rely on their
-   immediate .col-* being the nearest positioned ancestor, so restore it
-   here rather than hunting down every affected element individually. */
-.col,
-[class*="col-"] {
-    position: relative;
-}
-
-/* Bootstrap 5 added an xxl breakpoint (>=1400px) that widens every
-   .container variant from 1140px to 1320px. Bootstrap 4 topped out at
-   1140px, and several pages have absolutely-positioned elements
-   (rotated section labels, etc.) tuned against that width, so pin
-   containers back to the old max-width instead of chasing each one
-   individually. */
-@media (min-width: 1400px) {
-    .container,
-    .container-sm,
-    .container-md,
-    .container-lg,
-    .container-xl,
-    .container-xxl {
-        max-width: 1140px;
-    }
-}
-
 .doc-loader td 
 {       
     text-align: center;
