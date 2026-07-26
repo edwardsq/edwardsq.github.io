@@ -161,6 +161,7 @@ table {
 .design-goals{
     text-align: center;
     padding:30px;
+    position: relative;
     /* background-image: url("https://us.123rf.com/450wm/alexzel/alexzel1607/alexzel160700002/59581895-seamless-repeating-topographic-contour-map-background-vector-illustration.jpg?ver=6");
     background-attachment: fixed; */
     background-image: url("../images/dg-background.png");
@@ -174,10 +175,10 @@ table {
     font-family: 'Oswald', sans-serif;
     position: absolute;
     font-weight: 200;
-    left: -180px;
-    transform: rotate(-90deg);
-    margin: auto;
-    padding-top: 250px;
+    left: -20px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    margin: 0;
     display: inline-block;
 }
 
@@ -451,6 +452,7 @@ td{
         position: relative;
         font-weight: 200;
         left: unset !important;
+        top: unset !important;
         transform: unset !important;
         margin: auto;
         padding-top: 20px;

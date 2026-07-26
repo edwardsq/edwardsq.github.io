@@ -7,61 +7,39 @@
     height: 80vh;
 }
 
-.hex-container{
-    float: left;
+.contact-simple{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 500px;
+    padding: 0 20px;
 }
 
-.hex:before {
-    content: " ";
-    width: 0; height: 0;
-    border-bottom: 30px solid #030040;
-    border-left: 52px solid transparent;
-    border-right: 52px solid transparent;
-    position: absolute;
-    top: -30px;
+.contact-loader{
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
 }
 
-.hex {
-    margin-top: 30px;
-    width: 104px;
-    height: 60px;
-    background-color: #030040;
-    position: relative;
-    display: inline-block;
-    color: white;
+.contact-simple p{
+    font-family: 'Lato', sans-serif;
+    font-size: 24px;
+    color: #030040;
+    margin: 0;
 }
 
-.hex:after {
-    content: "";
-    width: 0;
-    position: absolute;
-    bottom: -30px;
-    border-top: 30px solid #030040;
-    border-left: 52px solid transparent;
-    border-right: 52px solid transparent;
-}
-.hex-row {
-    clear: left;
-}
-.hex-row.even {
-    margin-left: 53px;
+.contact-simple p a{
+    color: #030040;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
 }
 
-.contact-logo{
-    height: 60px;
-    width: auto;
-    display: block;
-    margin: auto;
-}
-
-.gradientback{
-
-    position: absolute;
-    display: block;
-    margin: auto;
-    bottom: 0;
-    width:500px;
-    height:200px;
-    background: linear-gradient(rgba(0,0,0,0), rgba(255,255,255,1));
-
+@media screen and (max-width: 600px){
+    .contact-simple{
+        flex-direction: column;
+        text-align: center;
+    }
+    .contact-simple p{
+        font-size: 20px;
+    }
 }
