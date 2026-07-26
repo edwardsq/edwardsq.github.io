@@ -293,12 +293,12 @@
 .halves-desc > div > div > div > h1{
     font-family: 'Oswald', sans-serif;
 }
-/* .gallery-img:hover{
+.gallery-img:hover{
     transform: scale(1.05);
     position: relative;
     z-index: 2;
     overflow-x: hidden;
-} */
+}
 #img-1{
     background-image: url("../images/mohsingif\ vsmall.gif");
 }
