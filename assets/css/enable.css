@@ -70,6 +70,7 @@
 .design-goals{
     text-align: center;
     padding:30px;
+    position: relative;
     /* background-image: url("../images/blue\ topographic.png");
     background-attachment: fixed;
     background-repeat: repeat; */
