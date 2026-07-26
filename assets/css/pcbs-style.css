@@ -66,17 +66,6 @@
     background-attachment: fixed;
     color: white;
 }
-.design-goals > h1{
-    font-family: 'Oswald', sans-serif;
-    position: absolute;
-    font-weight: 200;
-    left: -20px;
-    top: 50%;
-    transform: translateY(-50%) rotate(-90deg);
-    margin: 0;
-    display: inline-block;
-}
-
 #design-title{
     text-align: center;
     margin: auto;
@@ -279,16 +268,6 @@
     margin-top: 20px;
 }
 @media (max-width: 991.98px) {
-    .design-goals > h1{
-        position: relative;
-        font-weight: 200;
-        left: unset !important;
-        top: unset !important;
-        transform: unset !important;
-        margin: auto;
-        padding-top: 20px;
-        display: inline-block;
-    }
     .proj-splash-desc{
         display: none;
     }

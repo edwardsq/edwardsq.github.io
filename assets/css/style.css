@@ -770,10 +770,10 @@ a:visited
    assets/css/*-style.css file - verified byte-identical in every file that
    had them before consolidating). Rules with genuine per-page customizations
    (.proj-splash, .proj-splash-desc/-features, .gallery-num, .halves-desc >
-   div > div > div > h1, .learn-more, #copyright, .design-goals*) were left
-   in their page-specific files instead, since consolidating those would
-   silently break the customization (this shared file loads after the
-   page-specific one, so it would win the cascade tie).
+   div > div > div > h1, #copyright) were left in their page-specific files
+   instead, since consolidating those would silently break the customization
+   (this shared file loads after the page-specific one, so it would win the
+   cascade tie).
    ========================================================================== */
 
 table {
@@ -894,6 +894,29 @@ table {
     color: #030040;
     transition: 0.3s;
 }
+.design-goals > h1{
+    font-family: 'Oswald', sans-serif;
+    position: absolute;
+    font-weight: 200;
+    left: -20px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    margin: 0;
+    display: inline-block;
+}
+@media (max-width: 991.98px) {
+    .design-goals > h1{
+        position: relative;
+        font-weight: 200;
+        left: unset !important;
+        top: unset !important;
+        transform: unset !important;
+        margin: auto;
+        padding-top: 20px;
+        display: inline-block;
+    }
+}
+
 .learn-more > h2{
     font-family: 'Oswald', sans-serif;
 }

@@ -65,17 +65,6 @@
     background-attachment: fixed;
     color: white;
 }
-.design-goals > h1{
-    font-family: 'Oswald', sans-serif;
-    position: absolute;
-    font-weight: 200;
-    left: -180px;
-    transform: rotate(-90deg);
-    margin: auto;
-    padding-top: 250px;
-    display: inline-block;
-}
-
 .highlight-img{
     background-image: url("../images/bandwdownscaled33.jpg");
     background-size: cover;
@@ -168,15 +157,6 @@ td{
     margin-top: 20px;
 }
 @media (max-width: 991.98px) {
-    .design-goals > h1{
-        position: relative;
-        font-weight: 200;
-        left: unset !important;
-        transform: unset !important;
-        margin: auto;
-        padding-top: 20px;
-        display: inline-block;
-    }
     .proj-splash-desc{
         display: none;
     }
