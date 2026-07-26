@@ -2,7 +2,11 @@ html{
     overflow-x: hidden;
 }
 body{
-    overflow-x: hidden;
+    /* !important needed: the shared style.css sets body { overflow-x: auto }
+       and loads after this file, which would otherwise win the cascade tie
+       and silently re-enable the horizontal scrollbar this page doesn't want. */
+    overflow-x: hidden !important;
+    overflow-y: clip;
 }
 
 .back-button{
@@ -205,6 +209,10 @@ body{
 }
 .halves-desc > div > div > div > h1{
     font-family: 'Oswald', sans-serif;
+}
+.gallery{
+    overflow-x: hidden;
+    overflow-y: clip;
 }
 .gallery > div > div > .col-md{
     padding:0px !important;

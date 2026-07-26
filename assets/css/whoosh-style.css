@@ -6,6 +6,7 @@ body{
        and loads after this file, which would otherwise win the cascade tie
        and silently re-enable the horizontal scrollbar this page doesn't want. */
     overflow-x: hidden !important;
+    overflow-y: clip;
 }
 
 .doc-loader {
@@ -498,6 +499,7 @@ td{
 }
 .gallery{
     overflow-x: hidden;
+    overflow-y: clip;
 }
 .gallery > div > div > .col-md{
     padding:0px !important;
