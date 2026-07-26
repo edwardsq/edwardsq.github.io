@@ -636,7 +636,7 @@ td{
 #testingcoll{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/oventesting.png");
+    background-image: url("../images/oventesting.png");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -650,7 +650,7 @@ td{
 #rev0{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev0.png");
+    background-image: url("../images/ovenrev0.png");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -659,7 +659,7 @@ td{
 #napkin{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/napkintrans.png");
+    background-image: url("../images/napkintrans.png");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -667,7 +667,7 @@ td{
 #fd1{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/fd1.gif");
+    background-image: url("../images/fd1.gif");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -675,7 +675,7 @@ td{
 #fd2{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/fd2.gif");
+    background-image: url("../images/fd2.gif");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -683,7 +683,7 @@ td{
 #hexoff{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/hexoff.jpg");
+    background-image: url("../images/hexoff.jpg");
     background-repeat: no-repeat;
     min-height: 300px;
     padding: 20px;

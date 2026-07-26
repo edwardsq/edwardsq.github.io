@@ -636,7 +636,7 @@ td{
 #testingcoll{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/oventesting.png");
+    background-image: url("../images/oventesting.png");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -650,7 +650,7 @@ td{
 #rev0{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev0.png");
+    background-image: url("../images/ovenrev0.png");
     background-repeat: no-repeat;
     min-height: 400px;
     padding: 20px;
@@ -658,7 +658,7 @@ td{
 #rev1{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev1solo.png");
+    background-image: url("../images/ovenrev1solo.png");
     background-repeat: no-repeat;
     min-height: 500px;
     padding: 20px;
@@ -666,7 +666,7 @@ td{
 #rev1cook{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev1cook.png");
+    background-image: url("../images/ovenrev1cook.png");
     background-repeat: no-repeat;
     min-height: 300px;
     padding: 20px;
@@ -674,7 +674,7 @@ td{
 #rev1cookie{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev1cookie.png");
+    background-image: url("../images/ovenrev1cookie.png");
     background-repeat: no-repeat;
     min-height: 500px;
     padding: 20px;
@@ -682,7 +682,7 @@ td{
 #rev2{
     background-size: contain;
     background-position: center;
-    background-image: url("/images/ovenrev2.png");
+    background-image: url("../images/ovenrev2.png");
     background-repeat: no-repeat;
     min-height: 500px;
     padding: 20px;
