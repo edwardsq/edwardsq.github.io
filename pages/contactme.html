@@ -8,28 +8,7 @@
         <meta name="author" content="QuinnEdwards" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-        <script>
-        $(document).ready(function(){
-                $(".hamburger").addClass("scrolled-m")
-            });
-        </script>
-        <script>
-            $(document).ready(function(){
-            var $hamburger = $(".hamburger");
-            var $menu = $(".menu");
-            var $alreadyhere = $(".already-here");
-            $hamburger.on("click", function(e) {
-            $hamburger.toggleClass("is-active");
-            $menu.fadeToggle().css("display","flex");
-            // Do something else, like open/close menu
-            });
-            $alreadyhere.on("click", function(e) {
-            $hamburger.toggleClass("is-active");
-            $menu.fadeToggle().css("display","flex");
-            // Do something else, like open/close menu
-            });
-            });
-          </script>
+        <script src="../assets/js/static-header-menu.js"></script>
         <link href="https://fonts.googleapis.com/css?family=Cabin&display=swap" rel="stylesheet">
         <link rel="shortcut icon" href="../assets/images/QE Logo Circle.png" />    
         <link href='http://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
@@ -51,7 +30,7 @@
     <body>
         <div class="header-universal">
             <div class="header-background"></div>
-            <a href="../index.html#home"><img src="../assets/images/QE Logo Trans.png" class="logo-image"></a>
+            <a href="../index.html#home"><img loading="lazy" src="../assets/images/QE Logo Trans.png" class="logo-image"></a>
             <button class="hamburger hamburger--squeeze" type="button">
                 <span class="hamburger-box">
                   <span class="hamburger-inner"></span>
@@ -65,7 +44,7 @@
         </div>
         <div class="content-container">
             <div class="contact-simple">
-                <img src="../assets/images/loader.gif" alt="" class="contact-loader">
+                <img loading="lazy" src="../assets/images/loader.gif" alt="" class="contact-loader">
                 <p>If you'd like to get in touch, reach out on <a href="https://www.linkedin.com/in/quinn-edwards-4aa159163/" target="_blank">LinkedIn</a>.</p>
             </div>
         </div>

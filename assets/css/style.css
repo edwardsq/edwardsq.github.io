@@ -907,3 +907,37 @@ table {
 .learn-more > a{
     color: white !important;
 }
+
+/* Fills a positioned container the same way the background-image gifs these
+   replaced used to (background-size: cover/contain, background-position:
+   center), for divs that now hold a <video> instead. */
+.media-cover, .media-contain{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.media-cover{
+    object-fit: cover;
+}
+.media-contain{
+    object-fit: contain;
+}
+
+/* Hover-triggered background videos (the mach1-4 clips): the video sits over
+   the still background-image and is only shown/played while hovered, so nothing
+   downloads or plays until the visitor actually hovers it. hover-video.js
+   wires the play()/pause() side of this. */
+.hover-video-target{
+    position: relative;
+    overflow: hidden;
+}
+.hover-video-target > video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 150ms ease-in-out;
+}
+.hover-video-target:hover > video{
+    opacity: 1;
+}

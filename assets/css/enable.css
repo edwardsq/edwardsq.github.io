@@ -174,9 +174,6 @@
 #td-right{
     background-image: url(../images/logan\ wearing.jpg);
 }
-#assembly-right{
-    background-image: url(../images/enable_assembly_reversed.gif);
-}
 .halves-desc > div > div > div > h1{
     font-family: 'Oswald', sans-serif;
     font-size: 45px;
@@ -190,9 +187,6 @@
 #img-1{
     background-image: url("../images/enable_group.jpg");
 }
-#img-2{
-    background-image: url("../images/enable_forearm.gif");
-}
 #img-3{
     background-image: url("../images/enable_help.jpg");
 }
@@ -204,9 +198,6 @@
 }
 #img-6{
     background-image: url("../images/enable_whiteboard.JPG");
-}
-#img-7{
-    background-image: url("../images/enable_elbow.gif");
 }
 .gallery-num{
     color: lightgray;

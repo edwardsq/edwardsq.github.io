@@ -400,19 +400,11 @@
     padding: 20px;
 }
 #fd1{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/fd1.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 #fd2{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/fd2.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 #hexoff{

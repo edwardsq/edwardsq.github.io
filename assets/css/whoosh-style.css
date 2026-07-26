@@ -171,32 +171,16 @@
     background-image: url("../images/mach1\ crop_Moment.jpg");
 }
 
-#mach1:hover{
-    background-image: url("../images/mach1ani.gif");
-}
-
 #mach2{
     background-image: url("../images/mach2still.jpg");
-}
-
-#mach2:hover{
-    background-image: url("../images/mach2ani.gif");
 }
 
 #mach3{
     background-image: url("../images/mach3still.jpg");
 }
 
-#mach3:hover{
-    background-image: url("../images/mach3ani.gif");
-}
-
 #mach4{
     background-image: url("../images/mach4still.jpg");
-}
-
-#mach4:hover{
-    background-image: url("../images/mach4ani.gif");
 }
 
 #hovericon{

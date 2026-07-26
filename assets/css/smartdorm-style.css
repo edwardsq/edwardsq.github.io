@@ -120,7 +120,6 @@
     }
 }
 .story-img-container{
-    background-image: url("../images/bandwdownscaled33.jpg");
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -198,9 +197,6 @@
 }
 #lights-img-1{
     background-image: url("../images/sd_lightspic.jpg");
-}
-#lights-img-2{
-    background-image: url("../images/sd_lightsvid.gif");
 }
 #blinds-img-1{
     background-image: url("../images/sd_blinds.jpg");

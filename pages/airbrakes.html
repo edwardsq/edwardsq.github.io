@@ -7,35 +7,7 @@
 
     <!-- Bootstrap CSS -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script>
-        // Plain JS (no jQuery effects, which the slim build doesn't include) so this
-        // doesn't depend on which jQuery build a page happens to load.
-        document.addEventListener("DOMContentLoaded", function () {
-            var loader = document.querySelector(".doc-loader");
-
-            function hideLoader() {
-                if (!loader) return;
-                loader.style.opacity = "0";
-                setTimeout(function () { loader.style.display = "none"; }, 300);
-            }
-
-            var splash = new Image();
-            splash.onload = hideLoader;
-            splash.onerror = hideLoader;
-            splash.src = "../assets/images/rocket_full.png";
-            if (splash.complete) { hideLoader(); }
-        });
-
-        // Failsafe: reveal the page no matter what after 6s, even if the
-        // splash image or DOMContentLoaded itself never fire.
-        setTimeout(function () {
-            var loader = document.querySelector(".doc-loader");
-            if (loader) {
-                loader.style.opacity = "0";
-                loader.style.display = "none";
-            }
-        }, 6000);
-    </script>
+    <script src="../assets/js/doc-loader.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
@@ -50,30 +22,13 @@
 
     <title>Rocket Airbrakes</title>
     <link rel="shortcut icon" href="../assets/images/QE Logo Circle.png" />
-    <script>
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          const square = entry.target.querySelector('#abmov');
-
-          if (entry.isIntersecting) {
-            square.classList.add('tinydancer');
-          return; // if we added the class, exit the function
-          }
-
-    // We're not intersecting, so remove the class!
-    square.classList.remove('tinydancer');
-  });
-});
-
-      observer.observe(document.querySelector('.shuffle-test'));
-    </script>
   </head>
   <body>
-    <table class="doc-loader">
+    <table class="doc-loader" data-splash="../assets/images/rocket_full.png">
         <tbody>
             <tr>
                 <td>
-                    <img src="../assets/images/loader.gif" alt="Loading...">
+                    <img loading="lazy" src="../assets/images/loader.gif" alt="Loading...">
                 </td>
             </tr>
         </tbody>
@@ -82,7 +37,7 @@
     <div class="header-universal">
       <div class="header-background"></div>
       <a href="../index.html#portfolio"><div class="back-button">&#11104</div></a>
-      <a href="../index.html#home"><img src="../assets/images/QE Logo Trans.png" class="logo-image"></a>
+      <a href="../index.html#home"><img loading="lazy" src="../assets/images/QE Logo Trans.png" class="logo-image"></a>
       <button class="hamburger hamburger--squeeze" type="button">
           <span class="hamburger-box">
             <span class="hamburger-inner"></span>
@@ -105,15 +60,15 @@
       <div class="proj-splash-features">
         <div class="features-wrapper"><h4>PROJECT FEATURES</h4></div>
         <div class="feature">
-          <img src="../assets/images/Machining Icon.png" class="feature-icon">
+          <img loading="lazy" src="../assets/images/Machining Icon.png" class="feature-icon">
           <div class="feature-name">CAD/CAM/Machining</div>
         </div>
         <div class="feature">
-          <img src="../assets/images/ideaicon.png" class="feature-icon">
+          <img loading="lazy" src="../assets/images/ideaicon.png" class="feature-icon">
           <div class="feature-name">Mechanism Design</div>
         </div>
         <div class="feature">
-          <img src="../assets/images/Parametric Template.png" class="feature-icon">
+          <img loading="lazy" src="../assets/images/Parametric Template.png" class="feature-icon">
           <div class="feature-name">Control Systems</div>
         </div>
       </div>
@@ -127,15 +82,15 @@
     <div class="mobile-splash-features">
       <div class="features-wrapper"><h4>PROJECT FEATURES</h4></div>
       <div class="feature">
-        <img src="../assets/images/Machining Icon.png" class="feature-icon">
+        <img loading="lazy" src="../assets/images/Machining Icon.png" class="feature-icon">
         <div class="feature-name">CAD/CAM/Machining</div>
       </div>
       <div class="feature">
-        <img src="../assets/images/ideaicon.png" class="feature-icon">
+        <img loading="lazy" src="../assets/images/ideaicon.png" class="feature-icon">
         <div class="feature-name">Product Design</div>
       </div>
       <div class="feature">
-        <img src="../assets/images/3D Printing Icon.png" class="feature-icon">
+        <img loading="lazy" src="../assets/images/3D Printing Icon.png" class="feature-icon">
         <div class="feature-name">Rapid Prototyping</div>
       </div>
     </div>
@@ -187,13 +142,13 @@
     <div class="container-xxl g-0">
       <div class="row align-items-center">
         <div class="col-fluid text-center">
-          <div class="statement"><h1>MECHANICAL DESIGN</h1></div>
+          <div class="statement"><video class="media-contain" autoplay muted loop playsinline><source src="../assets/video/abdraw.mp4" type="video/mp4"></video><h1>MECHANICAL DESIGN</h1></div>
         </div>
       </div>
       
       <div class="row sandp500 no-pad g-0 justify-content-center align-items-center">
         <div class="col-lg-4 text-center shuffle-test" id="whiteboards">
-          <!-- <img src="../assets/images/ab top mov.png" id="abmov"/> -->
+          <!-- <img loading="lazy" src="../assets/images/ab top mov.png" id="abmov"/> -->
         </div>
         <div class="col-lg-4 text-center proto-text">
             <h1>
@@ -204,12 +159,11 @@
             </p>
         </div>
         <div class="col-lg-4 text-center" id="prototypes">
-          
-          <!-- <img src="../assets/images/prototypepile.png"/> -->
+          <video class="media-contain" autoplay muted loop playsinline><source src="../assets/video/abmach.mp4" type="video/mp4"></video>
         </div>
         <div class="row no-pad g-0 justify-content-center align-items-center">
-          <div class="col-lg-4 text-center shuffle-test" id="abani">
-            
+          <div class="col-lg-4 text-center" id="abani">
+            <video class="media-contain" autoplay muted loop playsinline><source src="../assets/video/abanicrop2.mp4" type="video/mp4"></video>
           </div>
           <div class="col-lg-4 text-center proto-text">
               <h1>
@@ -226,8 +180,8 @@
 
 
         <div class="row no-pad g-0 justify-content-center align-items-center">
-          <div class="col-lg-4 text-center shuffle-test" id="comp1">
-            
+          <div class="col-lg-4 text-center" id="comp1">
+            <video class="media-contain" autoplay muted loop playsinline><source src="../assets/video/compgif.mp4" type="video/mp4"></video>
           </div>
           <div class="col-lg-4 text-center proto-text">
               <h1>
@@ -278,7 +232,7 @@
            The resulting simulator is 3-DOF, with two spatial dimensions and one angular dimension for the rocket's pitch. It uses the 4th order Runge-Kutta method to solve the differential equations of flight and implements realistic wind, drag, and normal forces for our rocket geometry. The drag force of the airbrake was solved numerically in ANSYS Fluent by <a href="https://www.linkedin.com/in/sage-cooley/" target="_blank">Sage Cooley</a> for a wide variety of deployment percentages and dynamic pressures, and my simulator interpolates between those values to provide a continuous estimate of drag.
           </p>
         </div>
-        <div class="col-lg-6" id="console"></div>
+        <div class="col-lg-6" id="console"><video class="media-contain" autoplay muted loop playsinline><source src="../assets/video/consolerun2.mp4" type="video/mp4"></video></div>
       </div>
       <div class="row align-items-center csstart">
         <div class="col-lg-6 p-4">

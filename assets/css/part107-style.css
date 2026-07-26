@@ -148,7 +148,6 @@
     }
 }
 .story-img-container{
-    background-image: url("../images/bandwdownscaled33.jpg");
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -220,13 +219,4 @@
     justify-content: center;
     font-size: 30px;
     font-family: 'Oswald', sans-serif;
-}
-#durham-img{
-    background-image: url("../images/durham_gif.gif");
-}
-#germany-img{
-    background-image: url("../images/germay_gif.gif");
-}
-#brooklyn-img{
-    background-image: url("../images/brooklyn_gif.gif");
 }

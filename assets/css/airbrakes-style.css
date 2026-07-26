@@ -120,11 +120,7 @@
 }
 
 #abani{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/abanicrop2.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 
@@ -138,11 +134,7 @@
 }
 
 #comp1{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/compgif.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 #comp2{
@@ -161,11 +153,7 @@
 }
 
 #prototypes{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/abmach.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 
@@ -188,11 +176,7 @@
 }
 
 #console{
-    background-size: contain;
-    background-position: center;
-    background-image: url("../images/consolerun2.gif");
-    background-repeat: no-repeat;
-    min-height: 400px;
+    height: 400px;
     padding: 20px;
 }
 
@@ -554,10 +538,8 @@
 .statement{
     height: 85vh;
     width: 100%;
-    background-image: url("../images/abdraw.gif");
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
     display: flex;
     color: white;
     margin: none;
@@ -567,13 +549,25 @@
     margin-top: 20px;
 }
 
+.statement video{
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
 #state2{
     background-image: url("../images/controlsani3.gif");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-top: 20px;
 }
 
 #state3{
     background-image: url("../images/fcanimaybe.gif");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-top: 20px;
 }
 
@@ -589,6 +583,8 @@
 }
 
 .statement > h1{
+    position: relative;
+    z-index: 1;
     background-color: #030040;
     border-radius: 5px;
     padding: 10px;
