@@ -69,6 +69,15 @@ html{
     color:black !important;
 }
 
+/* The About Me pointer starts with .scrolled-p hardcoded in the HTML (so it's
+   black on load), and the scroll listener only ever removes that class once
+   you scroll back near the top, flipping it to white and leaving it there.
+   Pin it to black permanently regardless of scroll state. */
+#pointer-about
+{
+    color: black !important;
+}
+
 .hamburger.scrolled-m .hamburger-inner,
   .hamburger.scrolled-m .hamburger-inner::before,
   .hamburger.scrolled-m .hamburger-inner::after {
